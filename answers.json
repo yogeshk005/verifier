@@ -3,21 +3,21 @@
     "claim_id": "c-01",
     "verdict": "supported",
     "confidence": 0.96,
-    "primary_source": "BBNJ Agreement, UN BBNJ page (un.org/bbnjagreement) and UNTC status",
+    "primary_source": "UN Treaty Collection, BBNJ Agreement status (XXI-10): https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.pdf",
     "reasoning": "Official page gives entry into force as 17 January 2026."
   },
   {
     "claim_id": "c-02",
     "verdict": "contradicted",
     "confidence": 0.96,
-    "primary_source": "WTO, Members and Observers (wto.org); WTO news 30 Aug 2024",
+    "primary_source": "WTO, Members and Observers: https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
     "reasoning": "WTO has 166 members (Timor-Leste was the 166th), not 164."
   },
   {
     "claim_id": "c-03",
     "verdict": "supported",
     "confidence": 0.96,
-    "primary_source": "NATO, Member countries (nato.int)",
+    "primary_source": "U.S. Department of State, Depositary Notification, 7 March 2024: https://2021-2025.state.gov/wp-content/uploads/2024/03/NATO-North-Atlantic-Treaty-Notification-of-Deposit-of-Instrument-Sweden-March-7-2024.pdf; NATO, Sweden officially joins NATO: https://www.nato.int/en/news-and-events/articles/news/2024/03/07/sweden-officially-joins-nato",
     "reasoning": "Sweden acceded 7 March 2024 and was NATO's 32nd member."
   },
   {
