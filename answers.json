@@ -58,9 +58,9 @@
   {
     "claim_id": "c-09",
     "verdict": "contradicted",
-    "confidence": 0.55,
-    "primary_source": "Rome Statute, Article 126",
-    "reasoning": "Art. 126 sets a rule (first day of month after 60th day following 60th ratification), not the date 1 July 2002, though that date is true."
+    "confidence": 0.8,
+    "primary_source": "Rome Statute, Article 126; UN Treaty Collection status (XVIII-10): https://treaties.un.org/pages/showDetails.aspx?clang=_en&objid=0800000280025774",
+    "reasoning": "Article 126 gives the 60th-instrument formula but no calendar date; 1 July 2002 appears in UNTC's status record."
   },
   {
     "claim_id": "c-10",
@@ -192,8 +192,8 @@
     "claim_id": "c-28",
     "verdict": "contradicted",
     "confidence": 0.88,
-    "primary_source": "UN BBNJ page / UNTC status",
-    "reasoning": "145 signatories at entry into force, not 117."
+    "primary_source": "UN Treaty Collection, BBNJ Agreement status: https://treaties.un.org/Pages/showDetails.aspx?objid=08000002806222c4",
+    "reasoning": "UNTC status lists 145 signatories; it does not support the stated count of 117."
   },
   {
     "claim_id": "c-29",
