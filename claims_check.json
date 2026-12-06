@@ -1,0 +1,5 @@
+{
+  "expected_correct": 28,
+  "expected_brier": 0.144,
+  "how_you_measured": "I checked each statement against the official documents or pages I could reach (UN Treaty Collection notifications, WTO accession notices, NATO and ATT secretariat pages, the UN BBNJ page, treaty articles). Expected_correct is the sum of my stated confidences (27.6, rounded). Expected_brier assumes each verdict is right with probability equal to its confidence and applies the Brier formula from the brief (right: 1.5*(1-c)^2; wrong: the chosen verdict gets c^2, the true one gets (1-(1-c)/2)^2, the other gets ((1-c)/2)^2), then averages over thirty. Lowest-confidence items are c-09 (Article 126 gives the rule, not the date) and c-18 (staffing in budget papers); some counts (ATT, Rome Statute) came from secondary mirrors of depositary data, which is a residual risk."
+}
